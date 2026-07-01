@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 日本のマイナー法律クイズ〜法廷の達人・珍法編〜【Ver.07011534】",
+  "description": "",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
